@@ -1,0 +1,8 @@
+{
+  "uuid": "newelle-orb@mf-elsaigh.github.io",
+  "name": "Newelle Orb",
+  "description": "Adds a small floating button that opens, focuses and minimizes the Mini Window of the Newelle AI assistant, and keeps that window on top.\n\nRequires the Newelle app (io.github.qwersyk.Newelle). This is an unofficial extension.",
+  "shell-version": ["48"],
+  "settings-schema": "org.gnome.shell.extensions.newelle-orb",
+  "url": "https://github.com/mf-elsaigh/newelle-orb"
+}

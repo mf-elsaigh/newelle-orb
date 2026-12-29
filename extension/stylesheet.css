@@ -1,0 +1,25 @@
+.newelle-orb {
+    border-radius: 999px;
+    border: 2px solid rgba(255, 255, 255, 0.25);
+    background-color: #3584e4;
+    color: #ffffff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.newelle-orb:hover,
+.newelle-orb:focus {
+    background-color: #62a0ea;
+    border-color: #ffffff;
+}
+
+.newelle-orb.open {
+    border-color: #57e389;
+}
+
+.newelle-orb.starting {
+    background-color: #77767b;
+}
+
+.newelle-orb.error {
+    background-color: #c01c28;
+}

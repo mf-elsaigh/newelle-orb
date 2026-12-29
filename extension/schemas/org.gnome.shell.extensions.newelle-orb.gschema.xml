@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.newelle-orb" path="/org/gnome/shell/extensions/newelle-orb/">
+    <key name="orb-size" type="i">
+      <range min="32" max="96"/>
+      <default>52</default>
+      <summary>Orb diameter in logical pixels</summary>
+    </key>
+    <key name="orb-opacity" type="i">
+      <range min="20" max="100"/>
+      <default>90</default>
+      <summary>Orb opacity in percent</summary>
+    </key>
+    <key name="orb-monitor" type="s">
+      <default>''</default>
+      <summary>Connector of the orb's monitor; empty means the primary monitor</summary>
+    </key>
+    <key name="orb-x" type="d">
+      <range min="0.0" max="1.0"/>
+      <default>1.0</default>
+      <summary>Horizontal position as a fraction of the free work area</summary>
+    </key>
+    <key name="orb-y" type="d">
+      <range min="0.0" max="1.0"/>
+      <default>0.8</default>
+      <summary>Vertical position as a fraction of the free work area</summary>
+    </key>
+    <key name="keep-above" type="b">
+      <default>true</default>
+      <summary>Keep the Mini Window above other windows</summary>
+    </key>
+    <key name="all-workspaces" type="b">
+      <default>true</default>
+      <summary>Show the Mini Window on all workspaces</summary>
+    </key>
+    <key name="hide-in-fullscreen" type="b">
+      <default>false</default>
+      <summary>Hide the orb while its monitor shows a fullscreen window</summary>
+    </key>
+    <key name="hide-in-overview" type="b">
+      <default>true</default>
+      <summary>Hide the orb in the overview</summary>
+    </key>
+  </schema>
+</schemalist>
